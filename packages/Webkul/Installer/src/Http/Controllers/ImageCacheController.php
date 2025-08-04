@@ -19,7 +19,7 @@ class ImageCacheController
      *
      * @var string
      */
-    const KRAYIN_LOGO = 'https://updates.krayincrm.com/krayin.png';
+    const DIVISIONCRM_LOGO = 'https://updates.divisioncrm.com/division.png';
 
     /**
      * Get HTTP response of template applied image file
@@ -30,8 +30,8 @@ class ImageCacheController
     public function getImage($filename)
     {
         try {
-            $content = Cache::remember('krayin-logo', 10080, function () {
-                return $this->getImageFromUrl(self::KRAYIN_LOGO);
+            $content = Cache::remember('division-logo', 10080, function () {
+                return $this->getImageFromUrl(self::DIVISIONCRM_LOGO);
             });
         } catch (\Exception $e) {
             $content = '';

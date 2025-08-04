@@ -120,7 +120,7 @@ return [
         'index' => [
             'create-administrator' => [
                 'admin'            => 'مدير',
-                'krayin'           => 'Krayin',
+                'division'           => 'Division',
                 'confirm-password' => 'تأكيد كلمة المرور',
                 'email'            => 'البريد الإلكتروني',
                 'email-address'    => 'admin@example.com',
@@ -135,7 +135,7 @@ return [
                 'application-name'            => 'اسم التطبيق',
                 'argentine-peso'              => 'البيزو الأرجنتيني (ARS)',
                 'australian-dollar'           => 'الدولار الأسترالي (AUD)',
-                'krayin'                      => 'Krayin',
+                'division'                      => 'Division',
                 'bangladeshi-taka'            => 'التاكا البنغلاديشي (BDT)',
                 'brazilian-real'              => 'الريال البرازيلي (BRL)',
                 'british-pound-sterling'      => 'الجنيه الإسترليني البريطاني (GBP)',
@@ -218,24 +218,24 @@ return [
             ],
 
             'installation-processing' => [
-                'krayin'       => 'تثبيت Krayin',
-                'krayin-info'  => 'إنشاء جداول قاعدة البيانات، وقد يستغرق ذلك بضع دقائق',
+                'division'       => 'تثبيت Division',
+                'division-info'  => 'إنشاء جداول قاعدة البيانات، وقد يستغرق ذلك بضع دقائق',
                 'title'        => 'التثبيت',
             ],
 
             'installation-completed' => [
                 'admin-panel'                => 'لوحة المشرف',
-                'krayin-forums'              => 'منتديات Krayin',
+                'division-forums'              => 'منتديات Division',
                 'customer-panel'             => 'لوحة العميل',
-                'explore-krayin-extensions'  => 'استكشاف امتدادات Krayin',
+                'explore-division-extensions'  => 'استكشاف امتدادات Division',
                 'title'                      => 'اكتمال التثبيت',
-                'title-info'                 => 'تم تثبيت Krayin بنجاح على نظامك.',
+                'title-info'                 => 'تم تثبيت Division بنجاح على نظامك.',
             ],
 
             'ready-for-installation' => [
                 'create-databsae-table'   => 'إنشاء جدول قاعدة البيانات',
                 'install'                 => 'التثبيت',
-                'install-info'            => 'Krayin للتثبيت',
+                'install-info'            => 'Division للتثبيت',
                 'install-info-button'     => 'انقر على الزر أدناه ل',
                 'populate-database-table' => 'ملء جداول قاعدة البيانات',
                 'start-installation'      => 'بدء التثبيت',
@@ -246,8 +246,8 @@ return [
                 'locale'        => 'اللغة',
                 'main'          => 'بداية',
                 'select-locale' => 'اختر اللغة',
-                'title'         => 'تثبيت Krayin الخاص بك',
-                'welcome-title' => 'مرحبًا بك في Krayin',
+                'title'         => 'تثبيت Division الخاص بك',
+                'welcome-title' => 'مرحبًا بك في Division',
             ],
 
             'server-requirements' => [
@@ -274,15 +274,15 @@ return [
             ],
 
             'back'                     => 'رجوع',
-            'krayin'                   => 'Krayin',
-            'krayin-info'              => 'مشروع مجتمعي من قبل',
-            'krayin-logo'              => 'شعار Krayin',
+            'division'                   => 'Division',
+            'division-info'              => 'مشروع مجتمعي من قبل',
+            'division-logo'              => 'شعار Division',
             'continue'                 => 'متابعة',
-            'installation-description' => 'عادة ما تتضمن عملية تثبيت Krayin عدة خطوات. إليك نظرة عامة عامة على عملية التثبيت krayin',
+            'installation-description' => 'عادة ما تتضمن عملية تثبيت Division عدة خطوات. إليك نظرة عامة عامة على عملية التثبيت division',
             'installation-info'        => 'نحن سعداء برؤيتك هنا!',
             'installation-title'       => 'مرحبًا بك في التثبيت',
             'installation-wizard'      => 'لغة معالج التثبيت',
-            'title'                    => 'مثبت Krayin',
+            'title'                    => 'مثبت Division',
             'webkul'                   => 'Webkul',
         ],
     ],

@@ -10,11 +10,11 @@ use Webkul\Core\Repositories\CountryStateRepository;
 class Core
 {
     /**
-     * The Krayin version.
+     * The Division version.
      *
      * @var string
      */
-    const KRAYIN_VERSION = '2.1.2';
+    const DIVISIONCRM_VERSION = '2.1.2';
 
     /**
      * Create a new instance.
@@ -28,13 +28,13 @@ class Core
     ) {}
 
     /**
-     * Get the version number of the Krayin.
+     * Get the version number of the Division.
      *
      * @return string
      */
     public function version()
     {
-        return static::KRAYIN_VERSION;
+        return static::DIVISIONCRM_VERSION;
     }
 
     /**
