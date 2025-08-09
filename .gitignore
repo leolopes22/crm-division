@@ -1,0 +1,47 @@
+# =========================
+# Ignorar arquivos pesados
+# =========================
+
+# node_modules em qualquer subpasta
+**/node_modules/
+
+# cache das pasta bridge-whatsapp e crm-backend
+**/bridge-whatsapp/.wwebjs_auth
+**/bridge-whatsapp/.wwebjs_cache
+
+# Build do Next.js
+**/.next/
+**/out/
+
+# Build do Laravel
+**/vendor/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+
+# Arquivos de ambiente
+**/.env
+**/.env.*
+!.env.example
+
+# Cache
+**/.cache/
+**/.turbo/
+**/.eslintcache
+**/.parcel-cache
+
+# Cobertura de testes
+**/coverage/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
